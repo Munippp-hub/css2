@@ -1,0 +1,152 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f2f2f2;
+    padding: 20px;
+}
+
+.container {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+
+.headerbar {
+    background: #6a4fa3;
+    border: black;
+    display: flex;
+    margin-bottom: 15px;
+}
+
+.header {
+    flex: 1;
+    background: #f4c430;
+    padding: 10px;
+    color: #fff;
+    text-align: center;
+    margin: 10px;
+}
+
+.nav {
+    flex: 2;
+    background: orange;
+    padding: 10px;
+    margin: 10px;
+    color: #fff;
+    text-align: center;
+}
+
+.hav {
+    flex: 1;
+    background: #7aa6c2;
+    padding: 10px;
+    margin: 10px;
+    color: #fff;
+    text-align: center;
+}
+
+.content {
+    display: flex;
+    gap: 15px;
+}
+
+.sidebar {
+    width: 220px;
+    background: linear-gradient(180deg, #ff8c00, #ff6a00);
+    color: #fff;
+    border-radius: 6px;
+}
+
+.sidebar-title {
+    width: 220px;
+    height: 40px;
+    background: orange;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.nav-item {
+    background: #4caf50;
+    padding: 8px;
+    margin-bottom: 8px;
+}
+
+.item {
+    background: #6bcf70;
+    padding: 8px;
+}
+
+.main {
+    flex: 1;
+    background: #4e6484;
+    border-radius: 6px;
+}
+p.main2 {
+    text-align: center;
+    color: #fff;
+    padding: 20px;
+}   
+.main-title {
+background: #4caf50;
+padding-top: 10px;
+color: #fff;
+margin-bottom: 12px;
+}
+.top {
+    background: #e74c3c;
+    padding: 12px;
+    margin: 0px 12px 12px 12px;
+    color: #fff;
+}
+p.top {
+    text-align: center;
+}
+.middle {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.gallery {
+    flex: 2;
+    background: #3b7dd8;
+    padding: 12px;
+    color: #fff;
+}
+
+.widget {
+    flex: 1;
+    background: #7d4ea3;
+    padding: 12px;
+    color: #fff;
+}
+
+.cards {
+    background: #f1c40f;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.card {
+    flex: 1;
+    padding: 12px;
+    color: #fff;
+    text-align: center;
+}
+
+.card.a {
+    background: #e67e22;
+}
+
+.card.b1 {
+    background: #2e86c1;
+}
+
+.card.b2 {
+    background: #2874a6;
+}
